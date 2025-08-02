@@ -1,0 +1,4 @@
+<meta>
+    <info author="Panparard" name="AntiKey Hack Blocker" version="1.0" type="script"/>
+    <script src="client.lua" type="client"/>
+</meta>
